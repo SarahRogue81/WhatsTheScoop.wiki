@@ -1,0 +1,59 @@
+= What's The Scoop?™ theme for Pelican
+
+a template for Pelican based on https://picocss.com/[Pico CSS]
+
+== why?
+
+most of the Pelican themes are dated
+
+but, come to find out
+
+it's because the Pelican developers have seemed to not accept the pull requests. i think it's supposed to be automated, but it isn't anymore. maybe it's broken
+
+== also
+
+the main web page (or index) displays only one article at a time, so you must set `DEFAULT_PAGINATION` to 1 in your `pelicanconf.py` file
+
+== Pelican config variables
+
+the standard Pelican config variables are supported:
+
+    * AUTHOR
+    * CATEGORY_FEED_ATOM
+    * CATEGORY_FEED_ATOM_URL
+    * DEFAULT_PAGINATION
+    * FEED_ALL_ATOM
+    * FEED_ALL_ATOM_URL
+    * FEED_DOMAIN
+    * SITENAME
+    * SITEURL
+
+the W3 Blog Template part of this theme uses the following config variables:
+
+    * CURRENT_YEAR          (*default*: 2025)
+    * HIDE_AUTHORS          (*default*: False)
+    * LICENSE               (*default*: 'Attribution 4.0 International')
+    * LICENSE_URL           (*default*: 'https://creativecommons.org/licenses/by/4.0/')
+    * META_DESCRIPTION
+    * OVERRIDE_CSS
+    * ROBOTS_CONTENT        (*default*: 'noindex, nofollow')
+    * SITESUBTITLE
+    * SOCIAL_CARD_NAME      (*default*: 'social')
+
+my https://github.com/SarahRogue81/Pelican-Website/blob/main/pelicanconf.py[`pelicanconf.py`] and https://github.com/SarahRogue81/Pelican-Website/blob/main/publishconf.py[`publishconf.py`] files can be used to get a feel for how to use this
+
+or
+
+the https://github.com/SarahRogue81/W3.CSS-Template4Pelican[W3.CSS-Template4Pelican] theme itself can be used to figure it all out
+
+== Pelican pagination
+
+this theme does pagination, if setup
+
+== search engine optimization (SEO)
+
+summaries are listed as descriptions and ROBOTS_CONTENT can be set to index and/or follow
+
+adding a `robots.txt` file is a good idea as well
+
+be sure and install the https://github.com/pelican-plugins/sitemap/[sitemap] plugin and configure accordingly

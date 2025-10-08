@@ -1,0 +1,30 @@
+= installing W3.CSS-Template4Pelican: a Pelican theme with a W3.CSS UI
+
+this Pelican theme uses the link:https://www.w3schools.com/w3css/default.asp[W3.CSS UI] using their link:https://www.w3schools.com/w3css/w3css_templates.asp#:~:text=Blog%20Template[Blog Template]
+
+== first steps
+
+this is a theme for the link:https://getpelican.com/[Pelican site generator]
+
+as such, Pelican needs to be installed first
+
+== next steps
+
+once installed, a theme can be used, like this one
+
+[source,fish]
+```
+cd <pelican site folder>
+mkdir theme
+cd theme
+git clone git@github.com:SarahRogue81/W3.CSS-Template4Pelican.git
+cd ..
+pelican-themes -i theme/W3.CSS-Template4Pelican
+```
+
+in then, in your `pelicanconf.py` file, enable the plugin
+
+[source,python]
+```
+THEME = 'W3.CSS-Template4Pelican'
+```
