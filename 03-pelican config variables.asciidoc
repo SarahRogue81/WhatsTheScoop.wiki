@@ -30,12 +30,30 @@ the of the theme uses the following config variables:
     * ROBOTS_CONTENT        (**default**: 'noindex, nofollow')
     * TWITTER_CARD_VALUE    (**default**: 'summary')
     * TWITTER_USERNAME
-    * SITESUBTITLE
     * SHOW_AUTHORS          (**default**: False)
-    * SOCIAL_CARD_NAME      (**default**: 'social')
 
-my https://github.com/SarahRogue81/Pelican-Website/blob/main/pelicanconf.py[`pelicanconf.py`] and https://github.com/SarahRogue81/Pelican-Website/blob/main/publishconf.py[`publishconf.py`] files can be used to get a feel for how to use this
+`CURRENT_YEAR` is used in the copyright
+
+if you want to use Font Awesome, set `FONT_AWESOME` to the value to load your kit. this value is typically a 10 digit number, like 1234567890
+
+if you want to credit your hosting provider in the "powered by" section of the footer, set `HOSTING_PROVIDER` and `HOSTING_PROVIDER_URL`
+
+if you want to use a different Creative Commons license than the default, set `LICENSE` and `LICENSE_URL`
+
+`META_DESCRIPTION` is the description you want to use for the meta tag `description` - this is used for SEO (not really) but mainly what is displayed in search engine results
+
+set `OVERRIDE_CSS` to the name of your CSS file, for example "styles.css". this needs to be in your `content/css` folder. if you don't want to override the default CSS used in this theme, the don't set it at all. an example of this being set is at link:https://sarah-rogue.me/[my website]
+
+by default, What's the Scoop?™ blocks robots. but for better SEO, set `ROBOTS_CONTENT` to 'index, follow'
+
+by default, What's the Scoop?™ created a summary Twitter Card, whether you're using Twitter or not. set `TWITTER_CARD_VALUE` if you want something else
+
+set `TWITTER_USERNAME` if you want the site and content creator to be set in the Twitter Card - *do not* put the '@' in front of it
+
+for a website with multiple or guest authors, set `SHOW_AUTHORS` to `True`
+
+my https://github.com/SarahRogue81/Pelican-Website/blob/main/pelicanconf.py[`pelicanconf.py`] and https://github.com/SarahRogue81/Pelican-Website/blob/main/publishconf.py[`publishconf.py`] files can be used to get a feel for how to do this
 
 or
 
-the https://github.com/SarahRogue81/WhatsTheScoop[What's the Scoop?™] theme itself can be used to figure it all out
+the https://github.com/SarahRogue81/WhatsTheScoop[What's the Scoop?™] theme itself can be used to figure out how it all works
