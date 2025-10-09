@@ -1,6 +1,6 @@
-= installing W3.CSS-Template4Pelican: a Pelican theme with a W3.CSS UI
+= installing What's The Scoop?™: a Pelican theme with a Pico CSS UI
 
-this Pelican theme uses the link:https://www.w3schools.com/w3css/default.asp[W3.CSS UI] using their link:https://www.w3schools.com/w3css/w3css_templates.asp#:~:text=Blog%20Template[Blog Template]
+this Pelican theme uses link:https://picocss.com/[Pico CSS] for the UI
 
 == first steps
 
@@ -17,14 +17,14 @@ once installed, a theme can be used, like this one
 cd <pelican site folder>
 mkdir theme
 cd theme
-git clone git@github.com:SarahRogue81/W3.CSS-Template4Pelican.git
+git clone git@github.com:SarahRogue81/WhatsTheScoop.git
 cd ..
-pelican-themes -i theme/W3.CSS-Template4Pelican
+pelican-themes -i theme/WhatsTheScoop
 ```
 
 in then, in your `pelicanconf.py` file, enable the plugin
 
 [source,python]
 ```
-THEME = 'W3.CSS-Template4Pelican'
+THEME = 'WhatsTheScoop'
 ```
