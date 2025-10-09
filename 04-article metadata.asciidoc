@@ -1,0 +1,16 @@
+= article metadata
+
+What's The Scoop?™ uses two new article metadata values:
+
+    * author              (**default**: AUTHOR)
+    * twitter_username    (**default**: TWITTER_USERNAME)
+
+this is mainly for guest posts as the defaults are your values
+
+== author
+
+when present, it overrides the `AUTHOR` value in the 'by' line of the blog post article
+
+== twitter_username
+
+when present, it overrides the `TWITTER_USERNAME` value for the creator of the article in the Twitter Card

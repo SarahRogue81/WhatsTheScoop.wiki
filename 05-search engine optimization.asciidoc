@@ -1,0 +1,9 @@
+= search engine optimization (SEO)
+
+summaries are listed as descriptions and ROBOTS_CONTENT can be set to index and/or follow
+
+adding a `robots.txt` file is a good idea as well
+
+be sure and install the Python `pelican-sitemap` package, using `pip`, and https://github.com/pelican-plugins/sitemap[configure] accordingly
+
+What's The Scoop?™ also set the canonical meta tag properly for each index (main, category, tag, and author, if shown), article, categories, tags, and authors (if shown)
