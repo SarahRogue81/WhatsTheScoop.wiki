@@ -25,7 +25,6 @@ the of the theme uses the following config variables:
     * HOSTING_PROVIDER_URL
     * LICENSE               (**default**: 'Attribution 4.0 International')
     * LICENSE_URL           (**default**: 'https://creativecommons.org/licenses/by/4.0/')
-    * META_DESCRIPTION
     * OVERRIDE_CSS
     * ROBOTS_CONTENT        (**default**: 'noindex, nofollow')
     * TWITTER_CARD_VALUE    (**default**: 'summary')
@@ -39,8 +38,6 @@ if you want to use Font Awesome, set `FONT_AWESOME` to the value to load your ki
 if you want to credit your hosting provider in the "powered by" section of the footer, set `HOSTING_PROVIDER` and `HOSTING_PROVIDER_URL`
 
 if you want to use a different Creative Commons license than the default, set `LICENSE` and `LICENSE_URL`
-
-`META_DESCRIPTION` is the description you want to use for the meta tag `description` - this is used for SEO (not really) but mainly what is displayed in search engine results
 
 set `OVERRIDE_CSS` to the name of your CSS file, for example "styles.css". this needs to be in your `content/css` folder. if you don't want to override the default CSS used in this theme, the don't set it at all. an example of this being set is at link:https://sarah-rogue.me/[my website]
 
