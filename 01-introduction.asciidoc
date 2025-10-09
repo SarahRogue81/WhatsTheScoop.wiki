@@ -19,26 +19,35 @@ the main web page (or index) displays only one article at a time, so you must se
 the standard Pelican config variables are supported:
 
     * AUTHOR
+    * CATEGORIES_SAVE_AS
     * CATEGORY_FEED_ATOM
     * CATEGORY_FEED_ATOM_URL
+    * CSS_FILE
+    * DEFAULT_LANG
     * DEFAULT_PAGINATION
     * FEED_ALL_ATOM
     * FEED_ALL_ATOM_URL
     * FEED_DOMAIN
     * SITENAME
     * SITEURL
+    * TAGS_SAVE_AS
+    * THEME_STATIC_DIR
 
-the W3 Blog Template part of this theme uses the following config variables:
+the of the theme uses the following config variables:
 
-    * CURRENT_YEAR          (*default*: 2025)
-    * HIDE_AUTHORS          (*default*: False)
-    * LICENSE               (*default*: 'Attribution 4.0 International')
-    * LICENSE_URL           (*default*: 'https://creativecommons.org/licenses/by/4.0/')
+    * CURRENT_YEAR          (**default**: 2025)
+    * FONT_AWESOME
+    * HOSTING_PROVIDER
+    * HOSTING_PROVIDER_URL
+    * LICENSE               (**default**: 'Attribution 4.0 International')
+    * LICENSE_URL           (**default**: 'https://creativecommons.org/licenses/by/4.0/')
     * META_DESCRIPTION
     * OVERRIDE_CSS
-    * ROBOTS_CONTENT        (*default*: 'noindex, nofollow')
+    * ROBOTS_CONTENT        (**default**: 'noindex, nofollow')
+    * TWITTER_CARD_VALUE    (**default**: 'summary')
+    * TWITTER_USERNAME
     * SITESUBTITLE
-    * SOCIAL_CARD_NAME      (*default*: 'social')
+    * SOCIAL_CARD_NAME      (**default**: 'social')
 
 my https://github.com/SarahRogue81/Pelican-Website/blob/main/pelicanconf.py[`pelicanconf.py`] and https://github.com/SarahRogue81/Pelican-Website/blob/main/publishconf.py[`publishconf.py`] files can be used to get a feel for how to use this
 
