@@ -2,38 +2,42 @@
 
 the standard Pelican config variables are supported:
 
-    * AUTHOR
-    * AUTHORS_SAVE_AS
-    * CATEGORIES_SAVE_AS
-    * CATEGORY_FEED_ATOM
-    * CATEGORY_FEED_ATOM_URL
-    * CSS_FILE
-    * DEFAULT_LANG
-    * DEFAULT_PAGINATION
-    * DISPLAY_CATEGORIES_ON_MENU
-    * DISPLAY_PAGES_ON_MENU
-    * FEED_ALL_ATOM
-    * FEED_ALL_ATOM_URL
-    * FEED_DOMAIN
-    * SITENAME
-    * SITEURL
-    * TAGS_SAVE_AS
-    * THEME_STATIC_DIR
+....
+    • AUTHOR
+    • AUTHORS_SAVE_AS
+    • CATEGORIES_SAVE_AS
+    • CATEGORY_FEED_ATOM
+    • CATEGORY_FEED_ATOM_URL
+    • CSS_FILE
+    • DEFAULT_LANG
+    • DEFAULT_PAGINATION
+    • DISPLAY_CATEGORIES_ON_MENU
+    • DISPLAY_PAGES_ON_MENU
+    • FEED_ALL_ATOM
+    • FEED_ALL_ATOM_URL
+    • FEED_DOMAIN
+    • SITENAME
+    • SITEURL
+    • TAGS_SAVE_AS
+    • THEME_STATIC_DIR
+....
 
 the theme uses the following config variables:
 
-    * CURRENT_YEAR               (**default**: 2025)
-    * DISPLAY_AUTHORS_ON_MENU    (**default**: False)
-    * DISPLAY_TAGS_ON_MENU       (**default**: False)
-    * FONT_AWESOME
-    * HOSTING_PROVIDER
-    * HOSTING_PROVIDER_URL
-    * LICENSE                    (**default**: 'Attribution 4.0 International')
-    * LICENSE_URL                (**default**: 'https://creativecommons.org/licenses/by/4.0/')
-    * OVERRIDE_CSS
-    * ROBOTS_CONTENT             (**default**: 'noindex, nofollow')
-    * TWITTER_CARD_VALUE         (**default**: 'summary')
-    * TWITTER_USERNAME
+....
+    • CURRENT_YEAR               (default: 2025)
+    • DISPLAY_AUTHORS_ON_MENU    (default: False)
+    • DISPLAY_TAGS_ON_MENU       (default: False)
+    • FONT_AWESOME
+    • HOSTING_PROVIDER
+    • HOSTING_PROVIDER_URL
+    • LICENSE                    (default: 'Attribution 4.0 International')
+    • LICENSE_URL                (default: 'https://creativecommons.org/licenses/by/4.0/')
+    • OVERRIDE_CSS
+    • ROBOTS_CONTENT             (default: 'noindex, nofollow')
+    • TWITTER_CARD_VALUE         (default: 'summary')
+    • TWITTER_USERNAME
+....
 
 ---
 
