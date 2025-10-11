@@ -1,4 +1,4 @@
-= twitter
+= Twitter Cards
 
 the What's The Scoop?™ theme always makes Twitter Cards
 
