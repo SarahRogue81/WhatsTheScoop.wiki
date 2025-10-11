@@ -9,6 +9,8 @@ the standard Pelican config variables are supported:
     * CSS_FILE
     * DEFAULT_LANG
     * DEFAULT_PAGINATION
+    * DISPLAY_CATEGORIES_ON_MENU
+    * DISPLAY_PAGES_ON_MENU
     * FEED_ALL_ATOM
     * FEED_ALL_ATOM_URL
     * FEED_DOMAIN
@@ -17,21 +19,28 @@ the standard Pelican config variables are supported:
     * TAGS_SAVE_AS
     * THEME_STATIC_DIR
 
-the of the theme uses the following config variables:
+the theme uses the following config variables:
 
-    * CURRENT_YEAR          (**default**: 2025)
+    * CURRENT_YEAR               (**default**: 2025)
+    * DISPLAY_AUTHORS_ON_MENU    (**default**: False)
+    * DISPLAY_TAGS_ON_MENU       (**default**: False)
     * FONT_AWESOME
     * HOSTING_PROVIDER
     * HOSTING_PROVIDER_URL
-    * LICENSE               (**default**: 'Attribution 4.0 International')
-    * LICENSE_URL           (**default**: 'https://creativecommons.org/licenses/by/4.0/')
+    * LICENSE                    (**default**: 'Attribution 4.0 International')
+    * LICENSE_URL                (**default**: 'https://creativecommons.org/licenses/by/4.0/')
     * OVERRIDE_CSS
-    * ROBOTS_CONTENT        (**default**: 'noindex, nofollow')
-    * TWITTER_CARD_VALUE    (**default**: 'summary')
+    * ROBOTS_CONTENT             (**default**: 'noindex, nofollow')
+    * TWITTER_CARD_VALUE         (**default**: 'summary')
     * TWITTER_USERNAME
-    * SHOW_AUTHORS          (**default**: False)
+
+---
 
 `CURRENT_YEAR` is used in the copyright
+
+`DISPLAY_AUTHORS_ON_MENU` determines whether the authors button is displayed, which takes you to the list of authors
+
+`DISPLAY_TAGS_ON_MENU` determines whether the tags button is displayed, which takes you to the list of tags
 
 if you want to use Font Awesome, set `FONT_AWESOME` to the value to load your kit. this value is typically a 10 digit number, like 1234567890
 
@@ -43,14 +52,14 @@ set `OVERRIDE_CSS` to the name of your CSS file, for example "styles.css". this 
 
 by default, What's the Scoop?™ blocks robots. but for better SEO, set `ROBOTS_CONTENT` to 'index, follow'
 
-by default, What's the Scoop?™ created a summary Twitter Card, whether you're using Twitter or not. set `TWITTER_CARD_VALUE` if you want something else
+by default, What's the Scoop?™ creates a summary Twitter Card, whether you're using Twitter or not. set `TWITTER_CARD_VALUE` if you want something else
 
 set `TWITTER_USERNAME` if you want the site and content creator to be set in the Twitter Card - *do not* put the '@' in front of it
 
-for a website with multiple or guest authors, set `SHOW_AUTHORS` to `True`
+---
 
-my https://github.com/SarahRogue81/Pelican-Website/blob/main/pelicanconf.py[`pelicanconf.py`] and https://github.com/SarahRogue81/Pelican-Website/blob/main/publishconf.py[`publishconf.py`] files can be used to get a feel for how to do this
+my link:https://github.com/SarahRogue81/Pelican-Website/blob/main/pelicanconf.py[`pelicanconf.py`] and link:https://github.com/SarahRogue81/Pelican-Website/blob/main/publishconf.py[`publishconf.py`] files can be used to get a feel for how to do this
 
 or
 
-the https://github.com/SarahRogue81/WhatsTheScoop[What's the Scoop?™] theme itself can be used to figure out how it all works
+the link:https://github.com/SarahRogue81/WhatsTheScoop[What's the Scoop?™] theme itself can be used to figure out how it all works
