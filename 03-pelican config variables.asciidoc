@@ -3,6 +3,7 @@
 the standard Pelican config variables are supported:
 
     * AUTHOR
+    * AUTHORS_SAVE_AS
     * CATEGORIES_SAVE_AS
     * CATEGORY_FEED_ATOM
     * CATEGORY_FEED_ATOM_URL
