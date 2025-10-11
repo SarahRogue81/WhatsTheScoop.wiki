@@ -1,6 +1,6 @@
 = What's The Scoop?™ theme for Pelican
 
-a template for Pelican based on https://picocss.com/[Pico CSS]
+a template for Pelican based on link:https://picocss.com/[Pico CSS]
 
 == why?
 

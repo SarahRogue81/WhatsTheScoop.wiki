@@ -4,6 +4,6 @@ summaries are listed as descriptions and ROBOTS_CONTENT can be set to index and/
 
 adding a `robots.txt` file is a good idea as well
 
-be sure and install the Python `pelican-sitemap` package, using `pip`, and https://github.com/pelican-plugins/sitemap[configure] accordingly
+be sure and install the Python `pelican-sitemap` package, using `pip`, and link:https://github.com/pelican-plugins/sitemap[configure] accordingly
 
 What's The Scoop?™ also sets the canonical meta tag properly for each index (main, category, tag, and author), article, categories, tags, and authors page

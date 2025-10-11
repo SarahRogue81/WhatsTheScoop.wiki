@@ -28,3 +28,10 @@ in then, in your `pelicanconf.py` file, enable the plugin
 ```
 THEME = 'WhatsTheScoop'
 ```
+
+finally, set the correct pagination
+
+[source,python]
+```
+DEFAULT_PAGINATION = 1
+```
