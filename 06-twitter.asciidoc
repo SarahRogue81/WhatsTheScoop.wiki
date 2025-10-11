@@ -4,14 +4,16 @@ the What's The Scoop?™ theme always makes Twitter Cards
 
 == configuring
 
-the following `pelicanconf.py` file variables can have the following variables to configure the Twitter Card generated
+the following `pelicanconf.py` file variables are used to configure the Twitter Card
 
-    * TWITTER_CARD_VALUE    (*default*: 'summary')
-    * TWITTER_USERNAME
+....
+    • TWITTER_CARD_VALUE    (default: 'summary')
+    • TWITTER_USERNAME
+....
 
 the `TWITTER_CARD_VALUE` sets the card to either 'summary', 'summary_large_image', 'app', or 'player'
 
-for your main indexes, `TWITTER_USERNAME` is used for the content creator
+for the main indexes, `TWITTER_USERNAME` is used for the content creator
 
 each article can have a `twitter_username` property for the creator of the article
 
