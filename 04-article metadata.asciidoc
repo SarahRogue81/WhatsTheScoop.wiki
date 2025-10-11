@@ -2,8 +2,10 @@
 
 What's The Scoop?™ uses two new article metadata values:
 
-    * author              (**default**: AUTHOR)
-    * twitter_username    (**default**: TWITTER_USERNAME)
+....
+    • author              (default: AUTHOR)
+    • twitter_username    (default: TWITTER_USERNAME)
+....
 
 this is mainly for guest posts as the defaults are your values
 
