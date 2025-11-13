@@ -15,7 +15,7 @@ the `TWITTER_CARD_VALUE` sets the card to either 'summary', 'summary_large_image
 
 for the main indexes, `TWITTER_USERNAME` is used for the content creator
 
-each article can have a `twitter_username` property for the creator of the article
+each article can have a `twitter_username` metadata property for the creator of the article
 
 by default, `TWITTER_USERNAME` is used
 
