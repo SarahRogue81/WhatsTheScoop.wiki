@@ -19,4 +19,4 @@ each article can have a `twitter_username` metadata property for the creator of 
 
 by default, `TWITTER_USERNAME` is used
 
-but if you have articles written by guests on Twitter, you can use the article's `twitter_username` property to give them credit where credit is due
+but if you have articles written by guests on Twitter, you can use the article's `twitter_username` metadata property to give them credit where credit is due
